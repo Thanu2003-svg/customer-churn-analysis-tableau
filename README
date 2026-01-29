@@ -1,0 +1,69 @@
+# 📊 Customer Churn Analysis – Tableau Dashboard
+
+## 🔍 Project Overview
+This project analyzes customer churn behavior using **Tableau Public**.  
+The goal is to identify patterns and factors that contribute to customer churn and present insights through interactive dashboards.
+
+---
+
+## 🗂 Dataset
+- **Name:** Telco Customer Churn Dataset  
+- **Source:** Kaggle  
+- **Records:** 7,043 customers  
+- **Target Variable:** Churn (Yes / No)
+
+---
+
+## 🛠 Tools Used
+- **Tableau Public**
+- Data Visualization & Dashboarding
+- Exploratory Data Analysis (EDA)
+
+---
+
+## 📈 Dashboards Created
+
+### 1️⃣ Overall Customer Churn
+- Shows total churned vs retained customers
+- Helps understand churn distribution
+
+### 2️⃣ Churn by Contract Type
+- Month-to-month customers show the highest churn
+- Long-term contracts reduce churn significantly
+
+### 3️⃣ Churn vs Monthly Charges
+- Higher monthly charges correlate with higher churn
+- Price-sensitive customers are more likely to leave
+
+### 4️⃣ Churn vs Tenure
+- New customers churn more
+- Long-tenure customers are more stable
+
+---
+
+## 🧠 Key Insights
+- Month-to-month contracts are high-risk
+- Customers with high monthly charges churn more
+- Longer tenure = lower churn probability
+
+---
+
+## 🌐 Live Dashboard
+👉 **Tableau Public Link:**  
+*(Add your Tableau Public URL here after publishing)*
+
+---
+
+## 📌 Skills Demonstrated
+- Data Visualization
+- Business Insights
+- Tableau Dashboards
+- Analytical Thinking
+- Storytelling with Data
+
+---
+
+## 👩‍💻 Author
+**Name:** Thanu  
+**Role:** Aspiring Data Analyst  
+**GitHub:** https://github.com/Thanu2003-svg
